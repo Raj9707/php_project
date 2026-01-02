@@ -1,0 +1,86 @@
+/* Simple styles for the homepage */
+
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 76px; /* room for fixed navbar */
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+}
+
+.brand-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #fff;
+    padding: 4px;
+}
+
+.hero-section {
+    min-height: 100vh;
+    padding: 6rem 0 3rem 0;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.35)),
+        url("https://www.frostkingfk.com/wp-content/uploads/2023/01/groffer_blog11-scaled-1-1200x500.jpg")
+        center/cover no-repeat;
+    color: #fff;
+}
+
+.headline {
+    max-width: 540px;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.hero-section h1 {
+    font-size: clamp(2.6rem, 5vw, 3.6rem);
+    line-height: 1.1;
+}
+
+.hero-section .lead {
+    font-size: 1.2rem;
+    margin-bottom: 1.25rem;
+}
+
+.hero-section .btn {
+    font-size: 1.05rem;
+    padding: 0.9rem 1.6rem;
+}
+
+.product-card img {
+    object-fit: cover;
+}
+
+.how-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+    padding-top: 0.35rem;
+}
+
+@media (max-width: 767px) {
+    .hero-section {
+        padding: 5.5rem 1.5rem 3rem 1.5rem;
+        text-align: center;
+}
+    .headline {
+        margin: 0 auto;
+    }
+    .hero-section h1 {
+        font-size: clamp(2.3rem, 8vw, 3rem);
+    }
+    .hero-section .lead {
+        font-size: 1.1rem;
+    }
+    .hero-section .btn {
+        width: 100%;
+    }
+}
